@@ -1,0 +1,20 @@
+{
+  "name": "모임 정산표 · 회비 더치페이",
+  "short_name": "모임 정산표",
+  "description": "1차·2차 차수별 참석자 정산, 올림 단위, 입금 계좌까지 계산하고 카톡에 붙일 정산표 PNG 이미지로 저장하는 앱.",
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#f1f4fa",
+  "theme_color": "#3b57f0",
+  "categories": ["finance", "utilities", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
